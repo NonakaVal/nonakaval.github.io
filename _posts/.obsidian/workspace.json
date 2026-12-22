@@ -73,8 +73,8 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "2026-12-20-o-fruorescer.md",
-                "mode": "preview",
+                "file": "2026-08-19-permita-me-ser-voce.md",
+                "mode": "source",
                 "source": true,
                 "backlinks": true,
                 "backlinkOpts": {
@@ -88,7 +88,7 @@
                 }
               },
               "icon": "lucide-file",
-              "title": "2026-12-20-o-fruorescer"
+              "title": "2026-08-19-permita-me-ser-voce"
             }
           }
         ],
@@ -340,11 +340,11 @@
   },
   "active": "76c106f1ff98d0f3",
   "lastOpenFiles": [
+    "2026-12-20-o-fruorescer.md",
     "2025-12-09-o-conhecimento.md",
     "2025-08-20-arc-framework.md",
     "2025-06-10-conhecimento-fragmentado.md",
     "2025-05-29-um-resumo-sobre-aprender-com-anotacoes.md",
-    "2026-12-20-o-fruorescer.md",
     "2026-06-12-Vai-ficar-tudo-bem.md",
     "2026-06-15-base-bom-relatorio.md",
     "2026-07-03-flores.md",
